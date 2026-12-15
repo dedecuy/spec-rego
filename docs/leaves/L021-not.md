@@ -5,3 +5,5 @@ literal or body has no env — undefined and false both make it hold, any succes
 nothing. Errors from inside propagate; a non-strict builtin error is undefined inside, so the negation holds.
 A negated literal runs after the literals of its body that bind the variables it mentions, as OPA's safety pass
 reorders, and a variable mentioned inside `not { … }` must be bound outside it or declared inside it.
+
+Re-checked against the wave-2 case store; the implementation is unchanged from the first submission.
